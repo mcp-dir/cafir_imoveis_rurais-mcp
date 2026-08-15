@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/cafir_imoveis_rurais-mcp",
+  "title": "CAFIR (Imóveis Rurais)",
+  "description": "Looks up the Rural Property Registry (CAFIR) from the property's CIB. Platform-hosted, no credential",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/cafir_imoveis_rurais-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_cafir_imoveis_rurais"
+    }
+  ]
+}
